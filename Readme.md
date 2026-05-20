@@ -97,13 +97,6 @@ npm start
 | PUT    | /api/notes/:id     | Update note       |
 | DELETE | /api/notes/:id     | Delete note       |
 
----
-
-## 🧑‍💻 Author
-
-**Sumit Jangid**  
-Full Stack Developer  
-GitHub: https://github.com/sumitjangid044
 
 ---
 
